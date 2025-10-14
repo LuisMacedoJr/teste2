@@ -26,7 +26,7 @@ int main(){
 	    strcpy(texto,"Cima");
 	}
 	if (IsKeyPressed(KEY_DOWN)) {
-	    strcpy(texto,"Baixo");
+	    strcpy(texto,"baixinho");
 	}
 
 	// Atualiza o que eh mostrado na tela a partir do estado do jogo
